@@ -5,6 +5,22 @@ import * as vl from 'vega-lite-api';
  * generate and return the vega-lite JSON spec below.
  */
 
+export default function chart() {
+	return vl
+		.data('data/cars.json')
+		.facet({ row: { field: 'Origin' } })
+		.spec(
+			vl
+				.markPoint()
+				.encode(
+					vl.x().fieldQ('Horsepower'),
+					vl.y().fieldQ('Acceleration')
+				)
+				.facet({ row: { field: 'Cylinders' } })
+		)
+		.toSpec();
+}
+
 /*
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
