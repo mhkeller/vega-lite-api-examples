@@ -2,12 +2,12 @@ Vega-Lite API Examples
 ===
 [![tests](https://github.com/mhkeller/vega-lite-api-examples/actions/workflows/node.js.yml/badge.svg)](https://github.com/mhkeller/vega-lite-api-examples/actions/workflows/node.js.yml)
 
-> Examples completed: 582 / 703
+> Examples completed: 590 / 703
 
 - [Usage](#usage)
 - [Getting started](#getting-started)
 - [Notes](#notes)
-- [Example list](#example-list-completed-582--703)
+- [Example list](#example-list-completed-590--703)
 
 A repository containing [Vega-Lite-API](https://vega.github.io/vega-lite-api/) implementations of all of the examples in the [Vega-Lite gallery](https://vega.github.io/vega-lite/examples/).
 
@@ -72,7 +72,7 @@ function convertMarkValues (obj) {
 }
 ```
 
-## Example list (Completed: 582 / 703)
+## Example list (Completed: 590 / 703)
 
 * &nbsp; ✅ [airport_connections](./src/airport_connections.vl.js)
 * - [ ] [airport_connections_normalized](./src/airport_connections_normalized.vl.js)
@@ -282,19 +282,19 @@ function convertMarkValues (obj) {
 * &nbsp; ✅ [errorbar_tooltip](./src/errorbar_tooltip.vl.js)
 * - [ ] [errorbar_tooltip_normalized](./src/errorbar_tooltip_normalized.vl.js)
 * &nbsp; ✅ [facet_bullet](./src/facet_bullet.vl.js)
-* - [ ] [facet_bullet_normalized](./src/facet_bullet_normalized.vl.js)
-* - [ ] [facet_column_facet_column_point_future](./src/facet_column_facet_column_point_future.vl.js)
-* - [ ] [facet_column_facet_row_point_future](./src/facet_column_facet_row_point_future.vl.js)
+* &nbsp; ✅ [facet_bullet_normalized](./src/facet_bullet_normalized.vl.js)
+* &nbsp; ✅ [facet_column_facet_column_point_future](./src/facet_column_facet_column_point_future.vl.js)
+* &nbsp; ✅ [facet_column_facet_row_point_future](./src/facet_column_facet_row_point_future.vl.js)
 * &nbsp; ✅ [facet_cross_independent_scale](./src/facet_cross_independent_scale.vl.js)
 * &nbsp; ✅ [facet_custom](./src/facet_custom.vl.js)
 * &nbsp; ✅ [facet_custom_header](./src/facet_custom_header.vl.js)
-* - [ ] [facet_custom_header_normalized](./src/facet_custom_header_normalized.vl.js)
-* - [ ] [facet_custom_normalized](./src/facet_custom_normalized.vl.js)
+* &nbsp; ✅ [facet_custom_header_normalized](./src/facet_custom_header_normalized.vl.js)
+* &nbsp; ✅ [facet_custom_normalized](./src/facet_custom_normalized.vl.js)
 * &nbsp; ✅ [facet_grid_bar](./src/facet_grid_bar.vl.js)
-* - [ ] [facet_grid_bar_normalized](./src/facet_grid_bar_normalized.vl.js)
+* &nbsp; ✅ [facet_grid_bar_normalized](./src/facet_grid_bar_normalized.vl.js)
 * &nbsp; ✅ [facet_independent_scale](./src/facet_independent_scale.vl.js)
-* - [ ] [facet_independent_scale_layer_broken](./src/facet_independent_scale_layer_broken.vl.js)
-* - [ ] [facet_row_facet_row_point_future](./src/facet_row_facet_row_point_future.vl.js)
+* &nbsp; ✅ [facet_independent_scale_layer_broken](./src/facet_independent_scale_layer_broken.vl.js)
+* &nbsp; ✅ [facet_row_facet_row_point_future](./src/facet_row_facet_row_point_future.vl.js)
 * &nbsp; ✅ [geo_choropleth](./src/geo_choropleth.vl.js)
 * &nbsp; ✅ [geo_circle](./src/geo_circle.vl.js)
 * &nbsp; ✅ [geo_constant_value](./src/geo_constant_value.vl.js)
